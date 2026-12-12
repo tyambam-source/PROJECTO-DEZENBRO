@@ -1,0 +1,180 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+button{
+    font-family:"Poppins", sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:none;
+    outline: none;
+    border-radius: 40px;
+    font-size: 16px;
+    opacity:.8;
+    transition:all 1s;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+button:hover{
+    opacity:1;
+}
+    
+P{
+    opacity: .6;
+}
+a{
+    color:#ebe5e5;
+    text-decoration:none;
+    opacity: .7;
+    hover{
+        opacity:1;
+    }
+
+}
+body{
+    background-color: #020113;
+    color: #fff;
+    font-family: "poppins";
+}
+header{
+justify-content: space-between;
+  
+    align-items: center;  
+     display: flex;
+   padding: 4%;
+position: fixed;
+width:100%; top:0;left:0;
+top:0;
+z-index:999;
+
+   
+}
+header img{
+     width: 60px;
+    height: 60px;
+    border-radius: 50%;
+   
+}
+header nav ul{ 
+    display: flex;
+    gap:24px;
+    list-style-type: none;
+    background-color: rgba(255,255,255,0.1);
+    padding: 16px 26px;
+    border-radius: 12px;
+    backdrop-filter:blur(12px);
+   }
+
+section{
+    width:100%;
+     display:flex;
+     flex-direction: column;
+     padding: 4%;
+}
+.zona1{
+    align-items:center;
+    justify-content:center;
+     flex-direction:column;
+     display:flex;
+     gap: 10px;
+}
+.zona1{
+    background-image: url("asset/bjzona.jpg.jpg");
+    background-size:cover;
+    background-position: center;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.zona1 h1{
+    font-size:  14vw;
+    color: rgb(236, 236, 236);
+    mix-blend-mode: COLOR-DODGE;
+}
+.conteudo-principal{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    H2{
+        font-size:40px;
+        font-weight:500;
+    }
+}
+.botoes1{
+    display:flex;
+    align-items:center;
+    gap: 20px;
+    margin-top:28px;
+
+  
+}
+
+
+
+
+
+.botao1{
+  background-color:#ebe5e5;
+    padding: 6px 6px 6px 16px;
+    gap: 8px;
+    img{
+        width: 40px;
+    }
+}
+.botao2{
+    padding:16px;
+    background-color:rgba(252, 250, 252, 0.856);
+    color:#ffffff
+    bakground-image: url("asset")
+
+}
+p{
+    opacity:0.8;
+}
+.titulosessão{
+    font-size:60px; 
+    font-weight: 500;
+
+}
+.zona2{
+    align-items: center;
+    background-image: url("asset/bj2.jpg");
+}
+.DIVCARDS{
+      display:flex;
+    flex-wrap: wrap;
+    margin: 40px 0px 120px;
+
+}
+.card{
+    width: 32%;
+    padding: 32px 20px;
+    h2{
+         font-size: 24px;
+         font-weight: 500;
+         margin: 20px 0px 4px;
+    }
+}
+.branco{
+    background-color:#fffafa27;
+    border-radius:20px;
+   
+}
+.divimagem{
+    display:flex;
+    flex-wrap:wrap;
+    margin: 52px 0 80px;
+    gap: 8px 8px;
+    img{
+        width: 24.5%;
+        filter:saturate(0);
+      &:hover{
+        filter:saturate(1);
+      }
+    }
+}
